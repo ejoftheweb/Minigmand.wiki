@@ -1,0 +1,5 @@
+I try to use easily-understandable class names in all my code. In Minigma, I have taken the liberty of messing with accepted crypto and PGP terms. Instead of PublicKeys and PrivateKeys, in Minigma we have Locks (which are public) and Keys (which are private). Every public Lock has a corresponding private Key, and something which is locked with a particular Lock can only be unlocked using the matching Key. To pursue the analogy a little further, there is also a Locksmith object which generates the Lock-and-Key pairs, and a Lockstore which is a place for keeping locks. (Lockstore is actually an interface, because there are various ways of storing Locks)
+
+In code, you typically want to associate a Lock with a person, a user, who also has access to its corresponding Key. So when you model a user, you provide a Lock getLock() method. You might want to implement the Lockstore interface in your user directory objects. 
+
+Locks can lock  byte arrays, Strings, xml documents,  and BigBinary numbers. Everything is actually a byte array underneath, the String and BigBinary methods are for convenience. 

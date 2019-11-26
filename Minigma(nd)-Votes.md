@@ -1,0 +1,4 @@
+Minigma Votes is a separate package within Minigma that implements a digital secret balloting system. I have been interested in digital voting for some time and most online polling systems (like Twitter and Facebook polls) are worse than useless. Votes depends on every voter having a Lock and Key pair. Without the crypto, it's not secure. Votes implements one-person, one-vote, secretly. 
+
+By the way, I don't think digital voting should be used in public democratic elections. Like postal voting, it's not adequately defensible against coercion, and it excludes lots of people. We should vote for our politicians in a private booth in a public place. 
+But Votes can very usefully be used to handle the democratic management of clubs, societies and other groups where the risk of coercion is minimal. 

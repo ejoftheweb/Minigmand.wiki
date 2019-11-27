@@ -1,4 +1,3 @@
-Welcome to the Minigmand wiki!
 
 Minigmand is the Android version of Minigma, an easy-to-use (well, I think so) OpenPGP crypto library. 
 Minigma is a wrapper for the BouncyCastle java implementation of OpenPGP. The Legion of the Bouncy Castle are a bunch of really awesome crypto experts and I rely on them to do the hard stuff. I just wanted crypto, and in particular OpenPGP digital signatures, made easy to use in the code that I write. Much as I love Bouncy Castle, I wanted a simpler API and Minigma was the result.

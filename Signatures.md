@@ -3,6 +3,7 @@ Crypto is much more useful for asserting authenticity than it is for protecting 
 Arguably, crypto is:
 *  beneficial when used for authentication and
 *  harmful when used for secrecy.
- The benefit of authenticity outweighs the harm of secrecy. The closest most people come to crypto is the secure link between browser and server. PGP and Minigmand are about proving the authenticity of individuals.
+Secrecy is ultimately about deceit. It is sometimes desirable, but it keeps knowledge away from some people and in the hands of others. Nevertheless, if anyone is to have the power to keep secrets it is we the people. We, as individuals, have the right to know about everything that it, the government, corporations, authority, is doing on our behalf or with our money; and it has no right to know about anything that we lawfully do in private. But we all have the right to be assured that the person who says something is the person she claims to be. Signatures build trust and inclusivity; secrecy perpetuates deception and exclusivity. 
+The benefit of the authenticity that crypto brings outweighs any harm that the associated secrecy might entail, and the boring fact is that you can't have one without the other. 
 To sign anything digital, you need a Key. Turn whatever you want signed into a byte array and sign it with a key. That generates a separate Signature object.  
 Locks are used to verify Signatures. If a Signature is verified by a Lock, you can be pretty certain that it was signed with the corresponding Key. 

@@ -2,4 +2,4 @@ I try to use easily-understandable class names in all my code. In Minigma, I hav
 
 In code, you typically want to associate a Lock with a person, a user, who also has access to its corresponding Key. So when you model a user, you provide a Lock getLock() method. You might want to implement the Lockstore interface in your user directory objects. 
 
-Locks can lock  byte arrays, Strings, and BigBinary numbers. Everything is actually a byte array underneath, the String and BigBinary methods are for convenience. The locked object is another byte array, or a BigBinary. 
+Locks can lock  byte arrays, Strings, and [BigBinary](https://github.com/ejoftheweb/Minigmand/wiki/BigBinary) numbers. Everything is actually a byte array underneath, the String and [BigBinary](https://github.com/ejoftheweb/Minigmand/wiki/BigBinary) methods are for convenience. The locked object is another byte array, or a [BigBinary](https://github.com/ejoftheweb/Minigmand/wiki/BigBinary)

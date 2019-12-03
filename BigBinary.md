@@ -1,4 +1,4 @@
-uk.co.platosys.minigma.BigBinary is a class that wraps a byte array in an object.
+`uk.co.platosys.minigma.BigBinary` is a class that wraps a byte array in an object.
 
 Crypto is all about big numbers. Some of them are really massive - for example a 4096-bit asymmetric key.  Mostly  we are using shorter numbers such as 256-bit AES symmetric keys  or SHA digests. 
 

@@ -8,5 +8,5 @@ Secrecy is ultimately about deceit. It is sometimes desirable, but it keeps know
 
 The benefit of the authenticity that crypto brings outweighs any harm that the associated secrecy might entail, and the boring fact is that you can't have one without the other. This is an uncomfortable truth that few politicians seem to understand.
 
-To sign anything digital, you need a Key. Turn whatever you want signed into a byte array and sign it with a key. That generates a separate Signature object.  
+To sign anything digital, you need a Key. Turn whatever you want signed into a byte array and sign it with a Key. That generates a separate Signature object.  
 Locks are used to verify Signatures. If a Signature is verified by a Lock, you can be pretty certain that it was signed with the corresponding Key. 

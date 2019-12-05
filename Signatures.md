@@ -10,3 +10,5 @@ The benefit of the authenticity that crypto brings outweighs any harm that the a
 
 To sign anything digital, you need a Key. Turn whatever you want signed into a byte array and sign it with a Key. That generates a separate Signature object.  
 Locks are used to verify Signatures. If a Signature is verified by a Lock, you can be pretty certain that it was signed with the corresponding Key. 
+The Signature object has an overridden  "toString()" method that returns a Base64 representation of it, and a Signature(String) constructor that does the reverse.
+Signature is an extension of the abstract BaseSignature class, as is Certificate. The difference between a Signature and a Certificate is that a Certificate is the result of signing a Lock.  

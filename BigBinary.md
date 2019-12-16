@@ -2,6 +2,8 @@
 
 Crypto is all about big numbers. Some of them are really massive - for example a 4096-bit asymmetric key.  Mostly  we are using shorter numbers such as 256-bit AES symmetric keys  or SHA digests. 
 
+Inside PGP itself these big numbers are called multi-precision integers (MPI). 
+
 Numbers are numbers, the base we use to represent them - binary, octal, decimal, hex or whatever - is just for convenience. Inside the computer everything is binary bits anyway. But our transmission networks, including email and http:// are built around using text, computer text, using various coding methods such as ASCII and nowadays mostly UTF-8 (but in olden times there were other competing coding systems). So it is often more reliable to transmit text than it is a lot of binary data. PGP has its own way of transmitting binary data as text, called ASCII-Armor. ASCII-Armor represents big numbers not in binary (base 2), decimal (base 10) or hex (base 16) but in Base 64, using upper and lower case letters, numbers and a few symbols to make up a set of 64 digits so that each character in a string encodes exactly 6 bits of data, and then wraps the resulting string with some delimiting headers  so the system knows what is coming. 
 
 BigBinary has a "toString()" method which outputs a Base64 string, without the Ascii-Armor headers. However, all the OpenPGP-compatible objects have methods to encode themselves as Ascii-armored character streams. 

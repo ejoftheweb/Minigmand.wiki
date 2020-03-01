@@ -8,7 +8,7 @@ In your build.gradle file, add the following to the repositories section:
 And to the dependencies section:
 
 `implementation 'com.github.ejoftheweb:minigmand:v0.1.8.3'`
-
+Use the latest version number though. 
 (I don't recommend exposing the api yet, until the project is more stable, so don't use api).
 
 
